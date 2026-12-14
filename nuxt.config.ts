@@ -20,6 +20,7 @@ export default defineNuxtConfig({
         process.env.NODE_ENV === 'production'
           ? 'https://api.lzyszds.cn'
           : 'http://localhost:2024',// 'https://api.lzyszds.cn',//'http://localhost:2024',
+      STEAM_CARD_URL: 'https://steam.lzyszds.cn',
       VITE_ROUTER_MODE: 'history',
     },
   },

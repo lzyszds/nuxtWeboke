@@ -128,16 +128,10 @@ const open = (url: string) => {
           </ClientOnly>
           <HomeNewComment />
 
-          <!-- Steam个人资料 -->
-          <img
-            width="400"
-            height="140"
-            src="https://card.yuy1n.io/card/76561198970922610/radical,badge,group,text-fff,bg-game-1217060,badges,games,screenshots"
-            class="w-full h-full object-cover rounded-lg mt-3"
-            title="Steam个人信息"
-            alt="Steam个人信息"
-            @click="() => open('https://steamcommunity.com/profiles/76561198970922610')"
-          />
+          <!-- Steam个人资料（自建卡片） -->
+          <ClientOnly>
+            <HomeSteamCard />
+          </ClientOnly>
         </LzyEnterVisible>
       </div>
     </div>
