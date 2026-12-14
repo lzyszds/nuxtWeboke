@@ -131,6 +131,7 @@ const open = (url: string) => {
           <!-- Steam个人资料（自建卡片） -->
           <ClientOnly>
             <HomeSteamCard />
+            <HomeValorantCard />
           </ClientOnly>
         </LzyEnterVisible>
       </div>

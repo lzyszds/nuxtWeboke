@@ -192,9 +192,11 @@ onMounted(async () => {
         </div>
         <div class="rounded-lg bg-white/5 border border-white/10 py-1.5 px-1">
           <div class="text-xs font-semibold font-mono text-white">
-            {{ profile.counts.screenshots ?? '-' }}
+            {{ profile.counts.screenshots ?? profile.counts.friends ?? '-' }}
           </div>
-          <div class="text-[10px] text-slate-300/80">截图</div>
+          <div class="text-[10px] text-slate-300/80">
+            {{ profile.counts.screenshots !== null ? '截图' : '好友' }}
+          </div>
         </div>
       </div>
 
