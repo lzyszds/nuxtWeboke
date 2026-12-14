@@ -53,7 +53,7 @@ const findResult = computed(() => {
     <div class="search-card overflow-auto">
       <img
         v-if="!findResult.length"
-        src="https://www.api.lzyszds.cn/static/img/ezgif-3e9353c5b801c0.gif"
+        src="https://api.lzyszds.cn/static/img/ezgif-3e9353c5b801c0.gif"
         alt=""
       />
       <div

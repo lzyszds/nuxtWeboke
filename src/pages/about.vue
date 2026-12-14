@@ -229,7 +229,7 @@ const { counts, stop } = numberJump(record, 1);
                 decoding="async"
                 data-nimg="fill"
                 class="object-cover"
-                src="https://www.api.lzyszds.cn/pictureBedImage/OQli-X5pRicN9w9cAhUfgLRSFdNs0Zl76hzKIXdyoxg0gAA"
+                src="https://api.lzyszds.cn/pictureBedImage/OQli-X5pRicN9w9cAhUfgLRSFdNs0Zl76hzKIXdyoxg0gAA"
               />
               <div
                 class="absolute bottom-2 right-2 w-6 h-6 rounded-full bg-green-500 border-2 border-white"
