@@ -4,7 +4,7 @@
 // import dayjs from "dayjs";
 // import type { MessageOptions, messageType } from 'element-plus';
 // import { ElMessage, ElNotification } from 'element-plus';
-import gsap from 'gsap';
+import { gsap } from 'gsap';
 
 import dayjs from 'dayjs';
 
@@ -198,7 +198,10 @@ export const numberJump = (
   for (const key in record) {
     counts[key] = ref(0) // 创建响应式 ref
     const target = record[key].count
-    if (!gsap) continue
+    if (!import.meta.client || typeof gsap?.to !== 'function') {
+      counts[key]!.value = target
+      continue
+    }
     // 使用 GSAP 动画
     const tween = gsap.to(counts[key], {
       value: target, // 目标值
